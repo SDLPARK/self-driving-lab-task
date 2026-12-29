@@ -1,0 +1,65 @@
+{
+ "parts": {
+  "base_plate": {
+   "body": "base",
+   "material": "aluminium"
+  },
+  "housing": {
+   "body": "base",
+   "material": "plastic"
+  },
+  "drawer": {
+   "body": "drawer",
+   "material": "plastic"
+  }
+ },
+ "units": {
+  "drawer_slide": {
+   "type": "LS-28-120",
+   "fixed": "base",
+   "moving": "drawer",
+   "origin": [
+    -20,
+    0,
+    36
+   ],
+   "z": [
+    1,
+    0,
+    0
+   ],
+   "x": [
+    0,
+    -1,
+    0
+   ]
+  },
+  "camera": {
+   "type": "CM-40",
+   "fixed": "base",
+   "origin": [
+    -52,
+    0,
+    88.0
+   ],
+   "z": [
+    1,
+    0,
+    0
+   ],
+   "x": [
+    0,
+    1,
+    0
+   ]
+  }
+ },
+ "joints": {
+  "drawer": {
+   "units": [
+    "drawer_slide"
+   ],
+   "home": 105.0
+  }
+ }
+}

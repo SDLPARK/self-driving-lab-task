@@ -1,0 +1,80 @@
+{
+ "parts": {
+  "base_plate": {
+   "body": "base",
+   "material": "aluminium"
+  },
+  "motor_block": {
+   "body": "base",
+   "material": "plastic"
+  },
+  "nozzle": {
+   "body": "base",
+   "material": "plastic"
+  },
+  "vial_holder": {
+   "body": "shuttle",
+   "material": "plastic"
+  },
+  "cradle_tray": {
+   "body": "cradle",
+   "material": "plastic"
+  }
+ },
+ "units": {
+  "tilt_motor": {
+   "type": "SM-42",
+   "fixed": "base",
+   "moving": "cradle",
+   "origin": [
+    0,
+    42,
+    118.0
+   ],
+   "z": [
+    0,
+    -1,
+    0
+   ],
+   "x": [
+    1,
+    0,
+    0
+   ]
+  },
+  "shuttle_slide": {
+   "type": "LS-28-120",
+   "fixed": "base",
+   "moving": "shuttle",
+   "origin": [
+    -25,
+    0,
+    36
+   ],
+   "z": [
+    1,
+    0,
+    0
+   ],
+   "x": [
+    0,
+    -1,
+    0
+   ]
+  }
+ },
+ "joints": {
+  "tilt": {
+   "units": [
+    "tilt_motor"
+   ],
+   "home": 0
+  },
+  "shuttle": {
+   "units": [
+    "shuttle_slide"
+   ],
+   "home": 113.0
+  }
+ }
+}

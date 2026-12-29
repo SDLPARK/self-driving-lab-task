@@ -1,0 +1,129 @@
+{
+ "parts": {
+  "base_plate": {
+   "body": "base",
+   "material": "aluminium"
+  },
+  "column": {
+   "body": "base",
+   "material": "aluminium"
+  },
+  "carriage_plate": {
+   "body": "carriage",
+   "material": "aluminium"
+  },
+  "vial_seat": {
+   "body": "carriage",
+   "material": "plastic"
+  },
+  "cap_bar": {
+   "body": "carriage",
+   "material": "plastic"
+  },
+  "chuck_bracket": {
+   "body": "head",
+   "material": "aluminium"
+  }
+ },
+ "units": {
+  "x_slide": {
+   "type": "LS-40-160",
+   "fixed": "base",
+   "moving": "carriage",
+   "origin": [
+    -150,
+    0,
+    48
+   ],
+   "z": [
+    1,
+    0,
+    0
+   ],
+   "x": [
+    0,
+    -1,
+    0
+   ]
+  },
+  "z_slide": {
+   "type": "LS-40-80",
+   "fixed": "base",
+   "moving": "head",
+   "origin": [
+    0,
+    -44,
+    120.0
+   ],
+   "z": [
+    0,
+    0,
+    1
+   ],
+   "x": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "chuck": {
+   "type": "CC-25",
+   "fixed": "head",
+   "moving": "spindle",
+   "origin": [
+    0,
+    0,
+    142.0
+   ],
+   "z": [
+    0,
+    0,
+    1
+   ],
+   "x": [
+    1,
+    0,
+    0
+   ]
+  },
+  "clamp": {
+   "type": "VC-28",
+   "fixed": "carriage",
+   "origin": [
+    -112.0,
+    0,
+    80.0
+   ],
+   "z": [
+    0,
+    0,
+    1
+   ],
+   "x": [
+    1,
+    0,
+    0
+   ]
+  }
+ },
+ "joints": {
+  "x": {
+   "units": [
+    "x_slide"
+   ],
+   "home": 36.0
+  },
+  "lift": {
+   "units": [
+    "z_slide"
+   ],
+   "home": 72
+  },
+  "spin": {
+   "units": [
+    "chuck"
+   ],
+   "home": 0
+  }
+ }
+}

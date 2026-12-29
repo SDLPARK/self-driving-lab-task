@@ -1,0 +1,10 @@
+{
+ "parts": {
+  "rack_body": {
+   "body": "base",
+   "material": "plastic"
+  }
+ },
+ "units": {},
+ "joints": {}
+}

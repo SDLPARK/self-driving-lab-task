@@ -1,0 +1,51 @@
+{
+  "room": {
+    "width": 3400, "depth": 2600, "height": 2400, "bench_top": 750,
+    "column": [1700, 1450, 0, 2000, 1750, 2400],
+    "door": [0, 0, 0, 900, 900, 2400]
+  },
+  "cells": {
+    "a": {"place": [100, 2020, 0], "width": 1150, "depth": 580, "height": 650, "arm": [130, 290, 0]},
+    "b": {"place": [2900, 1300, 270], "width": 950, "depth": 500, "height": 650, "arm": [130, 250, 0]},
+    "wall": 10,
+    "port": {"width": 270, "height": 260},
+    "hole_pitch": 25, "first_hole": 12.5
+  },
+  "arm": {
+    "shoulder_height": 270, "upper_arm": 290, "forearm": 345, "wrist_to_grip": 270,
+    "ranges": [[-180, 180], [-120, 120], [-150, 150], [-360, 360], [-120, 120], [-360, 360]],
+    "bodies": {
+      "foot": {"frame": "base", "shapes": [{"box": [-75, -75, 0, 75, 75, 15]}]},
+      "column": {"frame": "column", "shapes": [{"tube": [15, 200, 126]}, {"capsule": [200, 270, 126]}]},
+      "upper_arm": {"frame": "upper_arm", "shapes": [{"capsule": [0, 290, 110]}]},
+      "forearm": {"frame": "forearm", "shapes": [{"capsule": [0, 345, 90]}]},
+      "wrist": {"frame": "wrist", "shapes": [{"capsule": [0, 60, 80]}]},
+      "gripper": {"frame": "tool", "shapes": [{"tube": [-175, -150, 76]}, {"box": [-75, -39, -150, 75, 39, -30]}]}
+    },
+    "gripper": {"opening": 84, "finger": [0, -11, -30, 14, 11, 4], "force_N": 30}
+  },
+  "robot": {
+    "shapes": [{"box": [-250, -250, 20, 250, 250, 300]}, {"box": [-60, -60, 300, 60, 60, 765]}, {"box": [-120, -120, 765, 560, 120, 780]}],
+    "front": 250, "dock_gap": 20,
+    "shelf": {"top": 780, "area": [285, -120, 560, 120], "holes": {"first": [300, -100], "pitch": 25, "count": [11, 9]}, "load_kg": 2}
+  },
+  "shaker": {
+    "base": [{"box": [-100, -90, 0, 100, 90, 85]}],
+    "plate_file": "shaker_plate.step",
+    "area": [-100, -90, 0, 100, 90, 122],
+    "seats": [[-30, 0, 96], [30, 0, 96]],
+    "circle": 10
+  },
+  "vial": {"body": {"diameter": 28, "from": 0, "to": 45}, "neck": {"diameter": 20, "from": 45, "to": 57}, "mouth": 15},
+  "cap": {"diameter": 25, "bore": 21, "height": 14, "roof": 2.5, "seat_on_vial": 45.5, "turns": 3, "pitch": 3},
+  "dish": {"file": "dish.step", "handle": [-45, -10, 0, -25, 10, 22], "lip": [[41, -5, 2], [41, 0, 2], [41, 5, 2]], "powder_leaves": [35, 120]},
+  "loads": {"closing_torque_Nm": 1.0, "closing_force_N": 20, "dish_kg": 0.05, "gravity": 9.81},
+  "speeds": {"arm_deg_s": 60, "slide_mm_s": 50, "rotary_deg_s": 90, "drive_mm_s": 300, "turn_deg_s": 45},
+  "times": {"gripper": 0.5, "chuck": 0.5, "clamp": 0.5, "dose": 5, "shake": 60, "photo": 10},
+  "limits": {"time_s": 420, "clearance": 3, "contact_area": 50, "layout_gap": 10, "envelope_excess": 5, "nozzle_above_mouth": [5, 120]},
+  "materials": {
+    "aluminium": {"density": 2700},
+    "steel": {"density": 7850},
+    "plastic": {"density": 1270}
+  }
+}

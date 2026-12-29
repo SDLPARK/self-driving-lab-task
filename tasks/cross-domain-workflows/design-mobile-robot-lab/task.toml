@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/app/output"]
+
+[task]
+name = "sdlpark/design-mobile-robot-lab"
+description = "Design an automated laboratory with two cells: arrange the machines, draw five stations in CAD, and program two robot arms, a mobile robot and the stations to run three samples side by side without a collision and in time."
+authors = [{ name = "Seongmin Park" }]
+keywords = ["self-driving-laboratory", "layout", "mechanical-design", "cad", "robot-arm", "mobile-robot", "scheduling", "collision"]
+
+[metadata]
+access = "public"
+approval_issue = 816
+owner = "SDLPARK"
+task_family = "Cross-domain workflows"
+asset_classes = ["laboratory-automation", "robot-cell", "mobile-robot"]
+capabilities = ["layout-design", "mechanical-design", "cad-modelling", "component-selection", "motion-planning", "scheduling"]
+data_provenance = "The pouring station, the capping station and the rack of the reference design follow a cell that SHAPE generated and were redrawn in simpler form. The photo station, the carrier and the arrangement of the two cells were drawn for this task. The catalogue is invented; no manufacturer data"
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+network_mode = "no-network"
+cpus = 4
+memory_mb = 8192
+build_timeout_sec = 1200
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 1800
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
